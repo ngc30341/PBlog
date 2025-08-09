@@ -1,7 +1,10 @@
 package org.example.controller;
 
+import com.mysql.cj.util.StringUtils;
 import org.example.domain.ResponseResult;
 import org.example.domain.entity.User;
+import org.example.enums.AppHttpCodeEnum;
+import org.example.exception.SystemException;
 import org.example.service.BlogLoginService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -28,8 +31,16 @@ public class BlogLoginController {
     private BlogLoginService blogLoginService;
     @PostMapping("/login")
     //@RequestBody 是 Spring MVC 中用于将 HTTP 请求体绑定到方法参数的注解，主要用于处理非表单数据（如 JSON、XML 等）
+
     public ResponseResult login(@RequestBody User user ) {
+        if(StringUtils.isNullOrEmpty(user.getUserName())){
+            throw new SystemException(AppHttpCodeEnum.REQUIRE_USERNAME);
+        }
         return blogLoginService.login(user);
 
+    }
+    @PostMapping("/logout")
+    public ResponseResult logout(){
+        return blogLoginService.logout();
     }
 }
