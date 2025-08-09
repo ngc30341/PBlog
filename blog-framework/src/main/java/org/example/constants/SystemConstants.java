@@ -22,5 +22,7 @@ public class SystemConstants
     public static final String Link_weitongguo= "1";
     public static final String Link_weishenhe= "2";
 
+    public static final String comment_root_id= "-1";
+
     
 }
