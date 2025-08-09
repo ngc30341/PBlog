@@ -24,5 +24,7 @@ public class SystemConstants
 
     public static final String comment_root_id= "-1";
 
-    
+
+    public static final String  LINK_COMMENT = "1";
+    public static final String  ARTICLE_COMMENT = "0";
 }

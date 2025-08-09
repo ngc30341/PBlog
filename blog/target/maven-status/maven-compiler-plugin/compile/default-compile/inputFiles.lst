@@ -3,4 +3,6 @@ D:\idea\project\PBlog\blog\src\main\java\org\example\controller\ArticleControlle
 D:\idea\project\PBlog\blog\src\main\java\org\example\controller\BlogLoginController.java
 D:\idea\project\PBlog\blog\src\main\java\org\example\config\SecurityConfig.java
 D:\idea\project\PBlog\blog\src\main\java\org\example\controller\CategoryController.java
+D:\idea\project\PBlog\blog\src\main\java\org\example\controller\CommentController.java
+D:\idea\project\PBlog\blog\src\main\java\org\example\filter\JwtAuthenticationTokenFilter.java
 D:\idea\project\PBlog\blog\src\main\java\org\example\blogApplication.java
